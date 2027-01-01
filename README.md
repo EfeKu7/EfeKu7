@@ -1,6 +1,7 @@
 ## Hello, I'm Efe Kunttaş! 
 
 🎓 3rd-year Software Engineering student at Istinye University
+
 🤖  Interested in backend development, databases, and algorithms  
 🚀 Continuously building projects to improve my skills  
 
