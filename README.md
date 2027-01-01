@@ -1,8 +1,10 @@
-## Hello, I'm Efe Kunttaş! 
+## Hello, I'm Efe Kunttaş! 👋
 
-🎓 3rd-year Software Engineering student at Istinye University
-🤖  Interested in backend development, databases, and algorithms  
-🚀 Continuously building projects to improve my skills  
+🎓 Third-year Software Engineering student at Istinye University  
+💻 Interested in Backend Development, Artificial Intelligence and Cybersecurity  
+🧠 Exploring Machine Learning, Natural Language Processing and Database Systems  
+🚀 Building real-world projects and continuously improving my technical skills  
+🎯 Open to internship opportunities and collaborative projects  
 
 ---
 
@@ -26,6 +28,14 @@
   - QA/Test Engineer & Financial Analyst in a 6-person team · Designed 51 test cases covering all functional requirements with a 100% pass rate in the final test run.
   - Developed multi-level DFDs and decision tables, conducted feasibility and cost-benefit analyses using NPV, ROI, payback and sensitivity analysis.
 
+- 🔹 **[Chat Moderation App](https://github.com/EfeKu7/chat-moderation_app)** – AI-powered Turkish text moderation
+  - Developed an NLP-based web application to detect and classify inappropriate Turkish chat messages.
+  - Implemented and compared TF-IDF, Logistic Regression, SVM and BERTurk using Macro F1-score for performance evaluation.
+  - Applied INT8 quantization for model optimization and built an interactive web interface using Gradio.
+
+- 🔹 **Study Organizer Application**
+  - Led a 5-person team building a Python app for planning and tracking study schedules.
+
 * **Job Board Data Pipeline (Python & SQLite)** - Web scraping, data storage, and analysis  
 * **Secure Flask Web Application** - Backend development and user data management  
 
@@ -44,3 +54,4 @@
 
 * **GitHub:** [@EfeKu7](https://github.com/EfeKu7)  
 * **LinkedIn:** www.linkedin.com/in/efe-kunttaş
+* **E-mail:** efe.kunttas07@gmail.com
